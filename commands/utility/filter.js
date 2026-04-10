@@ -1,0 +1,1 @@
+//filter and remove subplaces/games that were not updated to a certain time.
